@@ -1,53 +1,78 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BTS SIO IT-Manager</title>
+    <link rel="stylesheet" href="index.css">
 </head>
+<body>
+    <nav class="menu">
+        <a class="logo" href="index.html">BTS SIO IT-Manager</a>
+        <div class="liens">
+            <a class="lien actif" href="index.html" >Accueil</a>
+            <a class="lien" href="equipements.html">Equipements</a>
+            <a class="lien" href="collaborateur.html">Collaborateurs</a>
+            <a class="lien" href="tickets.html">Tickets</a>
+        </div>
+    </nav>
 
-<nav> 
-    
-    <fieldset>
-        <legend><h2>BTS SIO IT-Manager</h2></legend>
-    <a href="index.html">Accueil</a>
-    
-    <a href="equipements.html">Equipements</a>
+    <header class="entete">
+        <h1>BTS SIO IT-Manager</h1>
+        <p>Logiciel de gestion de parc informatique</p>
+    </header>
 
-    <a href="collaborateur.html">Collaborateurs</a>
+    <main>
+        <section id="stats">
+            <h2 class="titre">Tableau de bord</h2>
+            <div class="grille">
+                <article class="carte">
+                    <h3>Total équipements</h3>
+                    <p class="valeur">-</p>
+                </article>
+                <article class="carte">
+                    <h3>En service</h3>
+                    <p class="valeur">-</p>
+                </article>
+                <article class="carte">
+                    <h3>En stock</h3>
+                    <p class="valeur">-</p>
+                </article>
+                <article class="carte">
+                    <h3>En panne</h3>
+                    <p class="valeur">-</p>
+                </article>
+                <article class="carte">
+                    <h3>Tickets ouverts</h3>
+                    <p class="valeur">-</p>
+                </article>
+            </div>
+        </section>
 
-    <a href="tickets.html">Tickets</a>
+        <section id="equipements">
+            <div class="ligne-titre">
+                <h2 class="titre" >Derniers équipements ajoutés</h2>
+                <a class="bouton" href="ajouter.html">Ajouter un équipement</a>
+            </div>
 
-
-</fieldset>
-</nav>
-</br>
-
-
-
-<header>
-<h1>BTS SIO IT-Manager</h1>
-<h4>Logiciel de gestion de parc informatique</h4>
-</header>
-
-<main><fieldset>
-    <legend><h2>Tableau de bord</h2></legend>
-
-</fieldset>
-    <legend
-
-
-
-
-
-
-
-    
-</main>
-
-
-
-
-
-
+            <div class="conteneur-tableau">
+                <table class="tableau">
+                    <thead>
+                        <tr>
+                            <th scope="col">Équipement</th>
+                            <th scope="col">Type</th>
+                            <th scope="col">État</th>
+                            <th scope="col">Affecté à</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td></td><td></td><td></td><td></td></tr>
+                        <tr><td></td><td></td><td></td><td></td></tr>
+                        <tr><td></td><td></td><td></td><td></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+</body>
 </html>
